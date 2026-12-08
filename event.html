@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #dragItem {
+    background: lightblue;
+    padding: 20px;
+    width: 120px;
+    cursor: grab;
+    margin-bottom: 20px;
+}
+
+#dropArea {
+    background: lightgray;
+    padding: 40px;
+    border: 2px dashed black;
+}
+    </style>
+</head>
+<body>
+  <div id="dragItem" draggable="true">
+    Drag Me
+</div>
+
+<div id="dropArea">
+    Drop Here
+</div>
+<script src="event.js"></script>
+</body>
+</html>
